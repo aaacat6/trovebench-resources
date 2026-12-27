@@ -1,6 +1,6 @@
 # TroveBench · 本地游戏素材管理器
 
-[English](README.md) · **简体中文**　|　[在线体验《苍穹剑录》](https://www.trovebench.com/try/?lang=zh&library=skycrest) · [下载软件](https://www.trovebench.com/zh/download/) · [下载 45 秒演示 · 静音 MP4](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/media/trovebench-zh.mp4)
+[English](README.md) · **简体中文**　|　[在线体验《苍穹剑录》](https://www.trovebench.com/try/?lang=zh&library=skycrest) · [下载软件](https://www.trovebench.com/zh/download/) · [下载 45 秒演示 · 静音 MP4](https://github.com/aaacat6/trovebench-resources/raw/main/media/trovebench-zh.mp4)
 
 用 AI 做游戏，攒了几百张图。关卡跑起来了，回头想看看那座石桥到底用了哪张原图，连文件名都想不起来。
 
@@ -14,8 +14,10 @@
 
 | 模板 | 里面有什么 | 直接下载 |
 | --- | --- | --- |
-| [游戏项目目录](templates/game-project/) | 策划、美术、音频、程序共 22 个目录，附关卡评审表 | [中文 ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/game-project/game-project-zh.zip) |
+| [游戏项目目录](templates/game-project/) | 策划、美术、音频、程序共 22 个目录，附关卡评审表 | [中文 ZIP](https://github.com/aaacat6/trovebench-resources/raw/main/templates/game-project/game-project-zh.zip) |
 | [AI 图片选稿](templates/ai-image-review/) | 两个生成批次、CSV 候选清单、选稿记录和交付目录 | [中文 ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/ai-image-review/ai-image-review-zh.zip) |
+
+想一次下载两套模板和演示视频，可以到[仓库首页](https://github.com/aaacat6/trovebench-resources)，选择 **Code → Download ZIP**。
 
 已有项目可以只复制[关卡评审表](templates/game-project/level-review.zh-CN.md)或[选稿记录](templates/ai-image-review/selection.zh-CN.md)，保留引擎已经引用的文件路径。
 

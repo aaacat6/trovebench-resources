@@ -1,6 +1,6 @@
 # TroveBench · Local game asset manager
 
-**English** · [简体中文](README.zh-CN.md)　|　[Try Skycrest in your browser](https://www.trovebench.com/try/?lang=en&library=skycrest) · [Download the app](https://www.trovebench.com/en/download/) · [Download the 45-second demo · silent MP4](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/media/trovebench-en.mp4)
+**English** · [简体中文](README.zh-CN.md)　|　[Try Skycrest in your browser](https://www.trovebench.com/try/?lang=en&library=skycrest) · [Download the app](https://www.trovebench.com/en/download/) · [Download the 45-second demo · silent MP4](https://github.com/aaacat6/trovebench-resources/raw/main/media/trovebench-en.mp4)
 
 You remember the stone bridge and the waterfalls. Which of those hundred AI-generated images made it into the game?
 
@@ -16,6 +16,8 @@ Unzip a starter kit into a new folder. Both kits work with a file manager and a 
 | --- | --- | --- |
 | [Game project](templates/game-project/) | 22 folders for design, art, audio and code, plus a level review sheet | [Download ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/game-project/game-project-en.zip) |
 | [AI image review](templates/ai-image-review/) | Two batches, a CSV shortlist, a decision log and a folder for exports | [Download ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/ai-image-review/ai-image-review-en.zip) |
+
+To get both kits and the demos together, choose **Code → Download ZIP** at the top of this repository.
 
 Already have a project? Copy just the [level review sheet](templates/game-project/level-review.md) or the [image selection log](templates/ai-image-review/selection.md). Leave files referenced by your engine where they are.
 

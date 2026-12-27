@@ -1,6 +1,6 @@
 # Game project folders · 游戏项目目录
 
-[English ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/game-project/game-project-en.zip) · [中文 ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/game-project/game-project-zh.zip)
+[English ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/game-project/game-project-en.zip) · [中文 ZIP](https://github.com/aaacat6/trovebench-resources/raw/main/templates/game-project/game-project-zh.zip)
 
 ## English
 

@@ -6,7 +6,7 @@
 
 打开[《苍穹剑录》示例库](https://www.trovebench.com/try/?lang=zh&asset=model)，在本地留一份[关卡评审表](../templates/game-project/level-review.zh-CN.md)。网页示例刷新后会重置。
 
-![红龙 GLB 模型预览，右侧显示三角面数和相对路径](../media/model-zh.webp)
+[![红龙 GLB 模型预览，右侧显示三角面数和相对路径](https://www.trovebench.com/guides/model-zh.webp)](../media/model-zh.webp)
 
 1. **看轮廓。** 双击红龙模型（赤龙俯冲，原文件名 `Crimson_Dive.glb`），拖动鼠标绕到背后，看看翼尖和尾巴在哪里重叠。切到「实体加线框」查看布线。三角面数可以在这里确认，性能要在游戏里实测。
 2. **看路线。** 搜索「圣城灯光笔记」或 `Citadel_Lighting_Notes_v01.md`，读完光照要求，再[对比白天和黄昏的石桥](compare-images.zh-CN.md)。记下第一眼看到的地标。
