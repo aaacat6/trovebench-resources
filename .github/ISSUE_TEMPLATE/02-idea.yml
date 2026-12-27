@@ -1,0 +1,24 @@
+name: Feature request · 功能建议
+description: Suggest an improvement to the app, templates or guides. / 提出软件、模板或指南的改进建议。
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This discussion is public. Use a fictional example for confidential work.
+        这里的内容会公开。涉及保密项目时，请用虚构示例说明。
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do? / 你想完成什么？
+      description: Where does the current workflow slow you down? / 目前哪一步最费时间？
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would help? / 希望怎样改进？
+      description: An example of the desired result is welcome. / 可以举例说明理想的结果。
+    validations:
+      required: true

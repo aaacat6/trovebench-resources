@@ -1,2 +1,35 @@
-# trovebench-resources
-TroveBench · Local asset management for game developers and artists. Free game project folders, AI image review templates, and guides in English and Chinese.
+# TroveBench · Local game asset manager
+
+**English** · [简体中文](README.zh-CN.md)　|　[Try Skycrest in your browser](https://www.trovebench.com/try/?lang=en&library=skycrest) · [Download the app](https://www.trovebench.com/en/download/) · [Download the 45-second demo · silent MP4](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/media/trovebench-en.mp4)
+
+You remember the stone bridge and the waterfalls. Which of those hundred AI-generated images made it into the game?
+
+[TroveBench](https://www.trovebench.com/en/) lets you browse the folders your game already uses. Compare two versions of a scene, turn a 3D model around, and listen to a sound effect alongside the design notes. The files keep their original paths.
+
+[![The Skycrest web demo with scene art, a GLB dragon, sound waveforms and Markdown notes in the same folder view](media/trial-en.webp)](https://www.trovebench.com/try/?lang=en&library=skycrest)
+
+## Free templates
+
+Unzip a starter kit into a new folder. Both kits work with a file manager and a text editor, even without TroveBench.
+
+| Kit | Inside | Get started |
+| --- | --- | --- |
+| [Game project](templates/game-project/) | 22 folders for design, art, audio and code, plus a level review sheet | [Download ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/game-project/game-project-en.zip) |
+| [AI image review](templates/ai-image-review/) | Two batches, a CSV shortlist, a decision log and a folder for exports | [Download ZIP](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/ai-image-review/ai-image-review-en.zip) |
+
+Already have a project? Copy just the [level review sheet](templates/game-project/level-review.md) or the [image selection log](templates/ai-image-review/selection.md). Leave files referenced by your engine where they are.
+
+## Should the player reach the citadel at sunset or in daylight?
+
+[![Sunset and daylight views of the citadel, with the bridge visible in both versions](media/compare-en.webp)](guides/compare-images.md)
+
+- **[Compare the two scenes](guides/compare-images.md)** and record which version makes the route easier to spot.
+- **[Review a level](guides/level-review.md)** with a lighting brief, a 3D dragon and a spell sound in the same sample project.
+
+The browser demo uses sample files and resets on reload. To work with your own folders, see the [desktop guide](https://www.trovebench.com/en/docs/) or [browse all guides](https://www.trovebench.com/en/guides/).
+
+## Feedback
+
+[Report a bug or suggest a feature](https://github.com/aaacat6/trovebench-resources/issues/new/choose) in English or Chinese. Issues are public. Send account and purchase questions to [support@trovebench.com](mailto:support@trovebench.com).
+
+This is the official TroveBench resource repository. The app is proprietary. The templates are free to use and adapt in your projects.

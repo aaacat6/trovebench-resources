@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: TroveBench guides in English
+    url: https://www.trovebench.com/en/guides/
+    about: Browse workflows for local files, game assets and AI images.
+  - name: TroveBench 中文专题指南
+    url: https://www.trovebench.com/zh/guides/
+    about: 查看本地文件整理、游戏素材管理与 AI 图片选稿示例。

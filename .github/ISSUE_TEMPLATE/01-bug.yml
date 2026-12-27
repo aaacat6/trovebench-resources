@@ -1,0 +1,44 @@
+name: Bug report · 报告问题
+description: Tell us how to reproduce a problem in TroveBench, a template or a guide. / 反馈软件、模板或指南的问题。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public report · 公开反馈**
+
+        English and Chinese are welcome. Remove keys, account details, personal paths and private assets. For private matters email support@trovebench.com.
+
+        请隐去密钥、账户信息、个人路径和未公开素材。涉及隐私的问题请发邮件到 support@trovebench.com。
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen? / 在哪里遇到问题？
+      options:
+        - Desktop app / 桌面版
+        - Tablet app / 平板版
+        - Web demo or website / 网页试用或官网
+        - Browser extension / 浏览器扩展
+        - Template or guide / 模板或指南
+        - Other / 其他
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Platform and version / 平台和版本
+      description: Include the OS, app version, browser or template name if known. / 可填写系统、软件版本、浏览器或模板名。
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      description: A short example using sample files is ideal. / 可以用示例库描述最短复现步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results / 预期与实际结果
+    validations:
+      required: true
