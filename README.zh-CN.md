@@ -8,6 +8,16 @@
 
 [![《苍穹剑录》网页示例库实拍，场景原画、红龙模型、声音波形和策划笔记同屏显示](media/trial-zh.webp)](https://www.trovebench.com/try/?lang=zh&library=skycrest)
 
+## 给 AI 助手的本地 MCP 练习与素材交付示例
+
+[下载免费练习包](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/review-lab.zip) · 两份同名笔记、填好的选稿表和一张空白验收表。示例用虚构记录，解压后可离线查看。
+
+1. [在本地用 MCP 按标签查找游戏素材](guides/mcp-inventory.zh-CN.md)。让可信助手列出两份同名笔记，核对相对路径和条数。
+2. [从 AI 生成批次追到交付文件](guides/ai-asset-workflow.zh-CN.md)。从成品找回原图、提示词版本和选稿依据。
+3. [检查模型贴图和音视频版本](guides/asset-review.zh-CN.md)。按 Unity 或 Godot 现有目录填写验收记录，回到游戏中复查。
+
+本地 MCP 需要 [Mac 或 Windows 桌面版](https://www.trovebench.com/zh/download/)。已连接的助手可能修改文件，请先阅读[数据与权限说明](https://www.trovebench.com/zh/guides/ai-and-local-mcp/)。
+
 ## 两套免费模板
 
 解压到新文件夹就能用。只要有文件管理器和文本编辑器，没装 TroveBench 也能照着整理。

@@ -8,6 +8,16 @@ You remember the stone bridge and the waterfalls. Which of those hundred AI-gene
 
 [![The Skycrest web demo with scene art, a GLB dragon, sound waveforms and Markdown notes in the same folder view](media/trial-en.webp)](https://www.trovebench.com/try/?lang=en&library=skycrest)
 
+## Local MCP server and game asset review examples
+
+[Download the free practice kit](https://github.com/aaacat6/trovebench-resources/raw/refs/heads/main/templates/review-lab.zip) with two notes, a completed selection CSV and a blank checklist. These fictional records work offline.
+
+1. [Find game assets by tag with a local MCP server](guides/mcp-inventory.md). Have a trusted assistant distinguish two identical filenames by their relative paths.
+2. [Trace an AI-generated image to its prompt](guides/ai-asset-workflow.md). Follow an export back to the original batch and the reason it was selected.
+3. [Review 3D textures, audio and video revisions](guides/asset-review.md). Keep existing Unity or Godot paths and verify the handoff in the game.
+
+Local MCP requires [TroveBench desktop for Mac or Windows](https://www.trovebench.com/en/download/). Connected assistants can modify files. Read the [permissions guide](https://www.trovebench.com/en/guides/ai-and-local-mcp/) first.
+
 ## Free templates
 
 Unzip a starter kit into a new folder. Both kits work with a file manager and a text editor, even without TroveBench.
